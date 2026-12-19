@@ -1,8 +1,8 @@
 <svg
   xmlns="http://www.w3.org/2000/svg"
   width="520"
-  height="234"
-  viewBox="0 0 520 234"
+  height="360"
+  viewBox="0 0 520 360"
   role="img"
   aria-label="Linguagens"
 >
@@ -55,7 +55,7 @@
     x="1"
     y="1"
     width="518"
-    height="232"
+    height="358"
     rx="10"
     fill="#0d1117"
     stroke="#30363d"
@@ -96,7 +96,7 @@
             x="62"
             y="110"
             class="language"
-          >JavaScript</text>
+          >Go</text>
 
           <rect
             x="175"
@@ -113,12 +113,12 @@
             width="0"
             height="16"
             rx="8"
-            fill="#a72b38"
+            fill="#91303a"
           >
             <animate
               attributeName="width"
               from="0"
-              to="197.27"
+              to="153.28"
               dur="0.8s"
               begin="0.00s"
               fill="freeze"
@@ -132,7 +132,7 @@
             y="110"
             text-anchor="end"
             class="percentage"
-          >78.9%</text>
+          >61.3%</text>
 
         </g>
         
@@ -148,7 +148,7 @@
             x="62"
             y="152"
             class="language"
-          >CSS</text>
+          >TypeScript</text>
 
           <rect
             x="175"
@@ -165,12 +165,12 @@
             width="0"
             height="16"
             rx="8"
-            fill="#e34850"
+            fill="#c44550"
           >
             <animate
               attributeName="width"
               from="0"
-              to="31.40"
+              to="59.87"
               dur="0.8s"
               begin="0.12s"
               fill="freeze"
@@ -184,7 +184,7 @@
             y="152"
             text-anchor="end"
             class="percentage"
-          >12.6%</text>
+          >23.9%</text>
 
         </g>
         
@@ -200,7 +200,7 @@
             x="62"
             y="194"
             class="language"
-          >HTML</text>
+          >CSS</text>
 
           <rect
             x="175"
@@ -222,7 +222,7 @@
             <animate
               attributeName="width"
               from="0"
-              to="21.32"
+              to="20.54"
               dur="0.8s"
               begin="0.24s"
               fill="freeze"
@@ -236,7 +236,163 @@
             y="194"
             text-anchor="end"
             class="percentage"
-          >8.5%</text>
+          >8.2%</text>
+
+        </g>
+        
+        <g class="language-row">
+
+          <text
+            x="28"
+            y="236"
+            class="position"
+          >04</text>
+
+          <text
+            x="62"
+            y="236"
+            class="language"
+          >JavaScript</text>
+
+          <rect
+            x="175"
+            y="222"
+            width="250"
+            height="16"
+            rx="8"
+            fill="#161b22"
+          />
+
+          <rect
+            x="175"
+            y="222"
+            width="0"
+            height="16"
+            rx="8"
+            fill="#a72b38"
+          >
+            <animate
+              attributeName="width"
+              from="0"
+              to="7.42"
+              dur="0.8s"
+              begin="0.36s"
+              fill="freeze"
+              calcMode="spline"
+              keySplines="0.16 1 0.3 1"
+            />
+          </rect>
+
+          <text
+            x="494"
+            y="236"
+            text-anchor="end"
+            class="percentage"
+          >3.0%</text>
+
+        </g>
+        
+        <g class="language-row">
+
+          <text
+            x="28"
+            y="278"
+            class="position"
+          >05</text>
+
+          <text
+            x="62"
+            y="278"
+            class="language"
+          >PLpgSQL</text>
+
+          <rect
+            x="175"
+            y="264"
+            width="250"
+            height="16"
+            rx="8"
+            fill="#161b22"
+          />
+
+          <rect
+            x="175"
+            y="264"
+            width="0"
+            height="16"
+            rx="8"
+            fill="#8d2631"
+          >
+            <animate
+              attributeName="width"
+              from="0"
+              to="6.13"
+              dur="0.8s"
+              begin="0.48s"
+              fill="freeze"
+              calcMode="spline"
+              keySplines="0.16 1 0.3 1"
+            />
+          </rect>
+
+          <text
+            x="494"
+            y="278"
+            text-anchor="end"
+            class="percentage"
+          >2.5%</text>
+
+        </g>
+        
+        <g class="language-row">
+
+          <text
+            x="28"
+            y="320"
+            class="position"
+          >06</text>
+
+          <text
+            x="62"
+            y="320"
+            class="language"
+          >HTML</text>
+
+          <rect
+            x="175"
+            y="306"
+            width="250"
+            height="16"
+            rx="8"
+            fill="#161b22"
+          />
+
+          <rect
+            x="175"
+            y="306"
+            width="0"
+            height="16"
+            rx="8"
+            fill="#70202a"
+          >
+            <animate
+              attributeName="width"
+              from="0"
+              to="3.00"
+              dur="0.8s"
+              begin="0.60s"
+              fill="freeze"
+              calcMode="spline"
+              keySplines="0.16 1 0.3 1"
+            />
+          </rect>
+
+          <text
+            x="494"
+            y="320"
+            text-anchor="end"
+            class="percentage"
+          >0.4%</text>
 
         </g>
         
